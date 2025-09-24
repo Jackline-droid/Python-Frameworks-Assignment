@@ -1,0 +1,11 @@
+# Ignore Python virtual environment
+myenv/
+
+# Ignore large dataset files
+*.zip
+metadata.csv/metadata.csv
+
+
+# Ignore system files
+*.DS_Store
+Thumbs.db

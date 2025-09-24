@@ -1,0 +1,33 @@
+Brief Report
+
+1. Objective
+The goal of this analysis was to explore a sample of the CORD-19 dataset to understand trends in COVID-19 research papers, identify top journals, and see where most papers were published. The analysis also used a Streamlit app to present the findings interactively.
+
+2. Data Overview
+- Dataset used: metadata_sample.csv (sample of 50,000 rows from CORD-19 metadata)
+- Important columns: Title, Abstract, Publish Date, Journal, Source
+- Cleaning steps:
+  - Dropped rows missing title or abstract
+  - Converted publish dates to proper date format
+  - Checked for missing values
+
+3. Findings
+
+Publication Trends
+- Research output increased sharply in 2020 and remained high through 2021 and 2022.
+- The spike aligns with the global focus on COVID-19 research after the pandemic began.
+
+Top Journals
+- Journals like Nature, PLoS ONE, Science, The Lancet, and medRxiv published the most papers in this sample.
+
+Sources
+- Many papers came from preprint servers like bioRxiv and medRxiv, while others were from PMC and peer-reviewed journals.
+
+Observations from Charts
+- Bar charts show yearly trends and top journals clearly.
+- Filtering by year, journal, or keywords in the Streamlit app reveals patterns and makes exploring the data easier.
+
+4. Conclusion
+- COVID-19 research grew rapidly after the pandemic started.
+- A few journals and preprint servers dominate publication.
+- The Streamlit app makes it easier to explore papers interactively, helping users find relevant research quickly.
